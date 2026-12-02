@@ -6,6 +6,8 @@ The registry CoolCloud installs its apps from. One JSON file lists every app; ea
 >
 > **CoolCloud Enterprise** adds code review and release control, feature flags, engineering capacity, approvals, retention, customer operations and more. Enterprise apps stay visible here with an **ENTERPRISE ONLY** badge and no downloadable files.
 
+> **Phase 1 is built.** Fifty Community apps across files, customers, media, personal and household operations, community groups, quality checks and self-hosting now ship with working records, KPI cards, status filters and detailed in-app playbooks. The remaining catalogue entries stay visible as planned.
+
 - **Product homepage:** https://coolcloud.odoo.com/
 - **Browse:** https://openhcat.github.io/cc-appregistry/
 - **Registry file:** [`registry.json`](registry.json) — `https://raw.githubusercontent.com/openhcat/cc-appregistry/main/registry.json`

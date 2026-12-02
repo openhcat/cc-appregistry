@@ -1665,18 +1665,19 @@
       "id": "cc:file-hub",
       "name": "Central file hub",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Browse Collabora, cloud drives and project spaces in one place.",
       "icon": "fa-solid fa-folder-tree",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "files",
         "hub"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:file-requests",
@@ -1703,19 +1704,20 @@
       "id": "cc:pdf-tools",
       "name": "PDF tools",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Merge, split, reorder, rotate, compress and comment on PDFs.",
       "icon": "fa-regular fa-file-pdf",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "pdf",
         "merge",
         "compress"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:document-approval",
@@ -1763,37 +1765,39 @@
       "id": "cc:version-compare",
       "name": "Version comparison",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Compare document versions with a clear change summary.",
       "icon": "fa-solid fa-code-compare",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "versions",
         "compare",
         "changes"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:media-library",
       "name": "Media library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Images, video, brand assets and design files with tags and previews.",
       "icon": "fa-regular fa-images",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "media",
         "assets",
         "previews"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:digital-asset-manager",
@@ -1820,19 +1824,20 @@
       "id": "cc:secure-sharing",
       "name": "Secure sharing",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Share links with access controls, expiration and download settings.",
       "icon": "fa-solid fa-link",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "sharing",
         "links",
         "access"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:file-intake",
@@ -1880,18 +1885,19 @@
       "id": "cc:templates-library",
       "name": "Templates library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Approved proposals, briefs, spreadsheets, presentations and project documents.",
       "icon": "fa-regular fa-copy",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "templates",
         "documents"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:project-file-room",
@@ -1918,73 +1924,77 @@
       "id": "cc:backup-restore",
       "name": "Backup and restore",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Recover earlier versions or restore accidentally removed files.",
       "icon": "fa-solid fa-clock-rotate-left",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "backup",
         "restore",
         "versions"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:file-activity",
       "name": "File activity feed",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "See who uploaded, edited, shared or approved a file.",
       "icon": "fa-solid fa-wave-square",
       "accent": "projects",
       "category": "Files",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "activity",
         "audit",
         "files"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:help-center",
       "name": "Customer help center",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Searchable guides, FAQs, release notes and tutorials.",
       "icon": "fa-regular fa-circle-question",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "help center",
         "guides",
         "faq"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:support-portal",
       "name": "Support portal",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Customers submit requests, attach files, track status and see replies.",
       "icon": "fa-solid fa-headset",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "support",
         "portal",
         "requests"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:customer-space",
@@ -2032,19 +2042,20 @@
       "id": "cc:feedback-board",
       "name": "Feedback board",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Feature requests, votes and comments connected to internal plans.",
       "icon": "fa-regular fa-thumbs-up",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "feedback",
         "votes",
         "requests"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:success-plans",
@@ -2113,37 +2124,39 @@
       "id": "cc:customer-training",
       "name": "Training and certification hub",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Courses, walkthroughs, quizzes and completion tracking for customers.",
       "icon": "fa-solid fa-graduation-cap",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "training",
         "certification",
         "courses"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:customer-community",
       "name": "Customer community",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Discussions, peer groups, events and product announcements.",
       "icon": "fa-solid fa-users",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "community",
         "discussions",
         "events"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:usage-dashboard",
@@ -2170,19 +2183,20 @@
       "id": "cc:status-page",
       "name": "Service status page",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Publish availability, planned maintenance and incident updates.",
       "icon": "fa-solid fa-signal",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "status",
         "uptime",
         "incidents"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:customer-meetings",
@@ -2209,19 +2223,20 @@
       "id": "cc:surveys",
       "name": "Customer surveys",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Onboarding, satisfaction and post-support surveys connected to accounts.",
       "icon": "fa-regular fa-rectangle-list",
       "accent": "projects",
       "category": "Customers",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "survey",
         "nps",
         "feedback"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:billing-overview",
@@ -2248,199 +2263,210 @@
       "id": "cc:personal-media",
       "name": "Personal media library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Movies, shows, music, games and books you own, want or finished.",
       "icon": "fa-solid fa-clapperboard",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "media",
         "library",
         "personal"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:watchlist",
       "name": "Watchlist picker",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Combine watchlists, mood, runtime and who is watching.",
       "icon": "fa-solid fa-masks-theater",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "watchlist",
         "movies",
         "picker"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:photos-memories",
       "name": "Photos & memories",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Albums, event timelines, favorites and shared collections.",
       "icon": "fa-regular fa-images",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "photos",
         "albums",
         "memories"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:music-library",
       "name": "Music library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Playlists, listening history, ratings and rediscovery.",
       "icon": "fa-solid fa-music",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "music",
         "playlists",
         "listening"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:podcast-shelf",
       "name": "Podcast & audiobook shelf",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Subscriptions, queues, bookmarks, notes and progress.",
       "icon": "fa-solid fa-headphones",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "podcasts",
         "audiobooks",
         "queue"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:reading-library",
       "name": "Reading library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Ebooks, articles, comics, lists, highlights and progress.",
       "icon": "fa-solid fa-book-open",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "reading",
         "books",
         "highlights"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:game-library",
       "name": "Game library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Games across platforms, backlogs, playtime, achievements and ownership.",
       "icon": "fa-solid fa-gamepad",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "games",
         "backlog",
         "achievements"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:media-diary",
       "name": "Media diary",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "A personal journal of what you watched, read, played or listened to.",
       "icon": "fa-regular fa-pen-to-square",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "diary",
         "journal",
         "media"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:family-media",
       "name": "Family media space",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Profiles, shared lists, parental controls and household recommendations.",
       "icon": "fa-solid fa-people-roof",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "family",
         "profiles",
         "parental"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:media-inbox",
       "name": "Media inbox",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Save links, trailers, songs, books and videos to sort later.",
       "icon": "fa-solid fa-inbox",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "inbox",
         "save",
         "links"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:service-directory",
       "name": "Service directory",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Browse self-hosted integrations by media, photos, reading, home or files.",
       "icon": "fa-solid fa-server",
       "accent": "projects",
       "category": "Media",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "integrations",
         "directory",
         "self-host"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:media-connectors",
@@ -2489,289 +2515,305 @@
       "id": "cc:home-inventory",
       "name": "Home inventory",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Appliances, warranties, manuals, receipts and maintenance history.",
       "icon": "fa-solid fa-couch",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "home",
         "inventory",
         "warranty"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:home-maintenance",
       "name": "Home maintenance planner",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Recurring reminders for filters, inspections and seasonal chores.",
       "icon": "fa-solid fa-house-chimney-crack",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "home",
         "maintenance",
         "reminders"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:household-chores",
       "name": "Household chores",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Assign routines, rotate responsibilities and keep a shared checklist.",
       "icon": "fa-solid fa-broom",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "chores",
         "household",
         "routines"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:meal-planner",
       "name": "Meal planner & pantry",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Plan meals, track what is on hand and build a shopping list.",
       "icon": "fa-solid fa-utensils",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "meals",
         "pantry",
         "shopping"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:personal-admin",
       "name": "Personal admin tracker",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Renewal dates, appointments and important paperwork in one place.",
       "icon": "fa-regular fa-id-card",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "personal",
         "renewals",
         "paperwork"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:trip-organizer",
       "name": "Trip organizer",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Itineraries, reservations, packing lists and shared expenses.",
       "icon": "fa-solid fa-plane",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "travel",
         "itinerary",
         "packing"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:pet-care",
       "name": "Pet care planner",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Feeding routines, supplies, appointments and care notes.",
       "icon": "fa-solid fa-paw",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "pets",
         "care",
         "appointments"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:vehicle-manager",
       "name": "Vehicle manager",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Maintenance, documents, reminders and service records.",
       "icon": "fa-solid fa-car",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "vehicle",
         "maintenance",
         "documents"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:family-calendar",
       "name": "Family calendar",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Coordinate events, school dates, appointments and shared tasks.",
       "icon": "fa-regular fa-calendar",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "family",
         "calendar",
         "tasks"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:emergency-info",
       "name": "Emergency information",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Household contacts, instructions and essential records, kept secure.",
       "icon": "fa-solid fa-kit-medical",
       "accent": "projects",
       "category": "Personal & home",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "emergency",
         "contacts",
         "records"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:volunteer-coordinator",
       "name": "Volunteer coordinator",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Shifts, availability, roles and event checklists.",
       "icon": "fa-solid fa-people-carry-box",
       "accent": "projects",
       "category": "Community & groups",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "volunteers",
         "shifts",
         "events"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:club-hub",
       "name": "Club or association hub",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Membership, events, announcements, dues and shared resources.",
       "icon": "fa-solid fa-people-group",
       "accent": "projects",
       "category": "Community & groups",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "club",
         "membership",
         "events"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:event-operations",
       "name": "Event operations",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Schedules, equipment, vendors, volunteers and day-of tasks.",
       "icon": "fa-regular fa-calendar-check",
       "accent": "projects",
       "category": "Community & groups",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "events",
         "operations",
         "vendors"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:resource-booking",
       "name": "Shared resource booking",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Reserve rooms, tools, equipment, vehicles or community spaces.",
       "icon": "fa-regular fa-clock",
       "accent": "projects",
       "category": "Community & groups",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "booking",
         "resources",
         "spaces"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:neighborhood-requests",
       "name": "Neighborhood requests",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Maintenance reports, local ideas and follow-up status.",
       "icon": "fa-solid fa-house-flag",
       "accent": "projects",
       "category": "Community & groups",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "neighborhood",
         "requests",
         "maintenance"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:nonprofit-ops",
       "name": "Nonprofit operations",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Donors, grants, programs, volunteers and reporting deadlines.",
       "icon": "fa-solid fa-hand-holding-heart",
       "accent": "projects",
       "category": "Community & groups",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "nonprofit",
         "donors",
         "grants"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:procurement",
@@ -2861,145 +2903,153 @@
       "id": "cc:quality-checks",
       "name": "Quality checks",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Inspection lists, results and corrective actions.",
       "icon": "fa-solid fa-clipboard-check",
       "accent": "projects",
       "category": "Business operations",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "quality",
         "inspection",
         "checks"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:service-dashboard",
       "name": "Service dashboard",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Connected services, reachability and links to their interfaces.",
       "icon": "fa-solid fa-server",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "self-host",
         "services",
         "status"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:maintenance-calendar",
       "name": "Maintenance calendar",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Updates, backups, certificate renewals and routine checks.",
       "icon": "fa-regular fa-calendar-days",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "maintenance",
         "backups",
         "certificates"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:backup-checklist",
       "name": "Backup checklist",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Which services have backups and when recovery was last tested.",
       "icon": "fa-solid fa-database",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "backup",
         "recovery",
         "checklist"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:home-lab-changelog",
       "name": "Change log",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Configuration changes, dates and rollback notes.",
       "icon": "fa-solid fa-list",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "changelog",
         "changes",
         "rollback"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:home-lab-inventory",
       "name": "Home-lab inventory",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Servers, drives, network gear, software and warranties.",
       "icon": "fa-solid fa-network-wired",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "homelab",
         "inventory",
         "network"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:service-request",
       "name": "Service request board",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Broken connections, devices or shared services reported by household members.",
       "icon": "fa-solid fa-ticket",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "requests",
         "service",
         "household"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "cc:automation-library",
       "name": "Automation library",
       "developer": "cc",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Personal automations with descriptions, owners and enable/disable controls.",
       "icon": "fa-solid fa-robot",
       "accent": "projects",
       "category": "Self-hosting",
       "tier": "community",
-      "status": "planned",
-      "available": false,
+      "available": true,
       "tags": [
         "automation",
         "library",
         "controls"
-      ]
+      ],
+      "builtin": true,
+      "runtime": "core"
     },
     {
       "id": "selfhost:jellyfin",
