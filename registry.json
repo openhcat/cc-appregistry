@@ -1150,7 +1150,7 @@
       "name": "AI actions",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Task capture from chat, follow-up tracking, workflow recommendations, smart routing, natural-language commands and project setup. Runs through your Assistant provider key.",
+      "description": "Task capture from chat, follow-up tracking, workflow recommendations, smart routing, natural-language commands, project setup, auto-tagging, deadline and dependency suggestions and workflow explanations. Runs through your Assistant provider key.",
       "icon": "fa-solid fa-bolt",
       "accent": "assistant",
       "category": "AI",
@@ -1167,7 +1167,7 @@
       "name": "AI understanding",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Ask this workspace, thread catch-up, change summaries, cross-project search, freshness checks and terminology help, with citations.",
+      "description": "Ask this workspace, thread catch-up, change summaries, document comparison, cross-project search, freshness checks and terminology help, with citations.",
       "icon": "fa-solid fa-magnifying-glass-chart",
       "accent": "assistant",
       "category": "AI",
@@ -1201,7 +1201,7 @@
       "name": "AI writing",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Brief-to-assets, audience-aware rewrites, template generation, document Q&A, multilingual summaries and visual outlines.",
+      "description": "Brief-to-assets, audience-aware rewrites, template generation, document Q&A, multilingual summaries and visual outlines. Personalized onboarding guides are part of this bundle.",
       "icon": "fa-solid fa-pen-nib",
       "accent": "assistant",
       "category": "AI",
@@ -1315,6 +1315,124 @@
         "website",
         "cms"
       ]
+    },
+    {
+      "id": "cc:goals",
+      "name": "Goals & OKRs",
+      "icon": "fa-solid fa-bullseye",
+      "category": "Productivity",
+      "description": "Team goals with owners, targets, progress and rollups from the work that supports them.",
+      "accent": "goals",
+      "tags": [
+        "goals",
+        "okr"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:sprints",
+      "name": "Sprints",
+      "icon": "fa-solid fa-person-running",
+      "category": "Business",
+      "description": "Sprint boards, backlog and release tracking for product and engineering teams.",
+      "accent": "projects",
+      "tags": [
+        "sprints",
+        "agile"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:whiteboards",
+      "name": "Whiteboards",
+      "icon": "fa-solid fa-chalkboard",
+      "category": "Productivity",
+      "description": "Notes, text, boxes, ellipses and arrows on a shared canvas. The same boards open inside meeting rooms.",
+      "accent": "projects",
+      "tags": [
+        "whiteboard",
+        "diagram"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:automations",
+      "name": "Automations",
+      "icon": "fa-solid fa-wand-magic-sparkles",
+      "category": "Productivity",
+      "description": "When this happens, do that: no-code rules that keep routine work moving.",
+      "accent": "automations",
+      "tags": [
+        "automation",
+        "workflow"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:templates",
+      "name": "Templates",
+      "icon": "fa-regular fa-copy",
+      "category": "Productivity",
+      "description": "Reusable project, meeting and onboarding templates you can apply in one click.",
+      "accent": "projects",
+      "tags": [
+        "templates"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:dashboards",
+      "name": "Dashboards",
+      "icon": "fa-solid fa-chart-line",
+      "category": "Productivity",
+      "description": "Saved views of the numbers that matter, scoped to projects, tasks, sprints or goals.",
+      "accent": "dashboards",
+      "tags": [
+        "dashboards",
+        "reporting"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:booking",
+      "name": "Booking",
+      "icon": "fa-regular fa-calendar-check",
+      "category": "Productivity",
+      "description": "Bookable time for people, rooms and services.",
+      "accent": "booking",
+      "tags": [
+        "booking",
+        "calendar"
+      ],
+      "developer": "cc",
+      "version": "1.0.0",
+      "runtime": "core",
+      "builtin": true,
+      "available": true
     }
   ]
 }
