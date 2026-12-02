@@ -8,7 +8,7 @@
   "maintainer": "openhcat",
   "repo": "https://github.com/openhcat/cc-appregistry.git",
   "branch": "main",
-  "updated": "2026-11-22",
+  "updated": "2026-12-02",
   "categories": [
     "Files",
     "Productivity",
@@ -16,7 +16,13 @@
     "Communication",
     "Media",
     "AI",
-    "Developer"
+    "Developer",
+    "Work management",
+    "People & operations",
+    "Customers",
+    "Content",
+    "Operations",
+    "Self-hosting"
   ],
   "apps": [
     {
@@ -528,6 +534,786 @@
       ],
       "permissions": [
         "storage"
+      ]
+    },
+    {
+      "id": "cc:roadmaps",
+      "name": "Roadmaps",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Plan initiatives across teams, quarters and dependencies.",
+      "icon": "fa-solid fa-route",
+      "accent": "projects",
+      "category": "Work management",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "planning",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:issues",
+      "name": "Issue tracker",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Bug reports with severity, reproduction notes and links to tasks and releases.",
+      "icon": "fa-solid fa-bug",
+      "accent": "projects",
+      "category": "Work management",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "engineering",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:approvals",
+      "name": "Approvals",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Configurable review flows for expenses, content, purchases and project decisions.",
+      "icon": "fa-regular fa-circle-check",
+      "accent": "projects",
+      "category": "Work management",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "approval",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:resource-planner",
+      "name": "Resource planner",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "See who is assigned to what, upcoming availability and workload balance.",
+      "icon": "fa-solid fa-users-viewfinder",
+      "accent": "projects",
+      "category": "Work management",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "capacity",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:workload",
+      "name": "Workload & capacity",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Capacity views across projects, teams and time off.",
+      "icon": "fa-solid fa-scale-balanced",
+      "accent": "projects",
+      "category": "Work management",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "capacity",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:service-desk",
+      "name": "Service desk",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Internal help requests with queues, response targets and escalation rules.",
+      "icon": "fa-solid fa-headset",
+      "accent": "projects",
+      "category": "Work management",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "support",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:client-portal",
+      "name": "Client portal",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Let clients see project progress, share files and submit requests.",
+      "icon": "fa-solid fa-handshake",
+      "accent": "projects",
+      "category": "Customers",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "clients",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:support-inbox",
+      "name": "Customer support inbox",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Bring customer email and web requests into one shared queue.",
+      "icon": "fa-regular fa-inbox",
+      "accent": "projects",
+      "category": "Customers",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "support",
+        "email",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:proposals",
+      "name": "Proposals & quotes",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Generate branded proposals from reusable sections and pricing items.",
+      "icon": "fa-regular fa-file-lines",
+      "accent": "projects",
+      "category": "Customers",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "sales",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:contracts",
+      "name": "Contracts tracker",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Key dates, renewal reminders, owners and approval status.",
+      "icon": "fa-regular fa-file-signature",
+      "accent": "projects",
+      "category": "Customers",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "legal",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:campaigns",
+      "name": "Campaign planner",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Coordinate marketing calendars, assets, reviews and launch tasks.",
+      "icon": "fa-solid fa-bullhorn",
+      "accent": "projects",
+      "category": "Customers",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "marketing",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:announcements",
+      "name": "Announcements",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Company-wide updates with read receipts and acknowledgements.",
+      "icon": "fa-solid fa-bullhorn",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "communication",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:directory",
+      "name": "Employee directory",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Profiles, teams, skills, time zones and reporting lines.",
+      "icon": "fa-regular fa-address-book",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "people",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:onboarding",
+      "name": "Onboarding",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Reusable checklists for new employees, clients and projects.",
+      "icon": "fa-solid fa-person-walking-arrow-right",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "people",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:policies",
+      "name": "Policies & handbook",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Versioned policies with owners, review dates and acknowledgement tracking.",
+      "icon": "fa-solid fa-book-open",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "knowledge",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:assets",
+      "name": "Asset manager",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Track devices, software licences, warranties and assigned equipment.",
+      "icon": "fa-solid fa-laptop-file",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "assets",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:expenses",
+      "name": "Expense requests",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Submit purchases, attach receipts and route approvals.",
+      "icon": "fa-regular fa-receipt",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "finance",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:training",
+      "name": "Training hub",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Learning materials, completion checklists and role-based plans.",
+      "icon": "fa-solid fa-graduation-cap",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "learning",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:compliance",
+      "name": "Compliance tracker",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Assign control owners, collect evidence and schedule reviews.",
+      "icon": "fa-solid fa-shield-halved",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "compliance",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:events",
+      "name": "Event planner",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Internal events with guests, schedules, budgets and follow-up.",
+      "icon": "fa-regular fa-calendar-days",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "events",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:vendors",
+      "name": "Vendor tracker",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Vendors, contracts, renewal dates and review notes.",
+      "icon": "fa-solid fa-truck-field",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "procurement",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:sop",
+      "name": "SOP builder",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Repeatable procedures with owners, checklists and review reminders.",
+      "icon": "fa-solid fa-list-check",
+      "accent": "projects",
+      "category": "People & operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "knowledge",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:my-day",
+      "name": "My Day",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "A private planner that pulls tasks, meetings, reminders and priorities together.",
+      "icon": "fa-regular fa-sun",
+      "accent": "projects",
+      "category": "Productivity",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "planner",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:unified-inbox",
+      "name": "Inbox",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "One place for mentions, approvals, assigned tasks and important updates.",
+      "icon": "fa-regular fa-inbox",
+      "accent": "projects",
+      "category": "Productivity",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "inbox",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:reminders",
+      "name": "Reminders",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Personal and shared reminders attached to a task, document or chat.",
+      "icon": "fa-regular fa-bell",
+      "accent": "projects",
+      "category": "Productivity",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "reminders",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:focus",
+      "name": "Focus mode",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Block time for a task, quiet notifications and show the next priority.",
+      "icon": "fa-solid fa-moon",
+      "accent": "projects",
+      "category": "Productivity",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "focus",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:team-calendar",
+      "name": "Team calendar",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Shared events, availability, holidays and project milestones.",
+      "icon": "fa-regular fa-calendar",
+      "accent": "projects",
+      "category": "Productivity",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "calendar",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:decisions",
+      "name": "Decision register",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Record decisions, rationale, owner, date and related work.",
+      "icon": "fa-solid fa-gavel",
+      "accent": "projects",
+      "category": "Productivity",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "decisions",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:content-calendar",
+      "name": "Content calendar",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Plan posts, campaigns, newsletters and review dates.",
+      "icon": "fa-regular fa-calendar-check",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "marketing",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:design-review",
+      "name": "Design review",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Collect feedback on images and PDFs with comments pinned to specific areas.",
+      "icon": "fa-regular fa-images",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "review",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:video-updates",
+      "name": "Video updates",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Short async team updates attached to projects.",
+      "icon": "fa-solid fa-video",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "video",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:agenda",
+      "name": "Meeting agenda planner",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Build agendas from open tasks and collect topics before a meeting.",
+      "icon": "fa-regular fa-list-alt",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "meetings",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:room-booking",
+      "name": "Meeting room scheduler",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Reserve rooms and shared equipment.",
+      "icon": "fa-solid fa-door-open",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "meetings",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:polls",
+      "name": "Polls & surveys",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Collect team feedback, votes and availability.",
+      "icon": "fa-solid fa-chart-simple",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "feedback",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:glossary",
+      "name": "Glossary",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Shared definitions for company terms, products and projects.",
+      "icon": "fa-solid fa-spell-check",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "knowledge",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:release-notes",
+      "name": "Release notes",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Gather completed work into customer-facing or internal updates.",
+      "icon": "fa-solid fa-code-branch",
+      "accent": "projects",
+      "category": "Content",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "releases",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:risk-register",
+      "name": "Risk register",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Track likelihood, impact, mitigation and owners for project risks.",
+      "icon": "fa-solid fa-triangle-exclamation",
+      "accent": "projects",
+      "category": "Operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "risk",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:decision-approvals",
+      "name": "Decision approvals",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Route proposals to the right reviewers and preserve approval history.",
+      "icon": "fa-regular fa-circle-check",
+      "accent": "projects",
+      "category": "Operations",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "approval",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:ai-actions",
+      "name": "AI actions",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Task capture from chat, follow-up tracking, workflow recommendations, smart routing, natural-language commands and project setup. Runs through your Assistant provider key.",
+      "icon": "fa-solid fa-bolt",
+      "accent": "assistant",
+      "category": "AI",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "ai",
+        "actions",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:ai-understanding",
+      "name": "AI understanding",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Ask this workspace, thread catch-up, change summaries, cross-project search, freshness checks and terminology help, with citations.",
+      "icon": "fa-solid fa-magnifying-glass-chart",
+      "accent": "assistant",
+      "category": "AI",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "ai",
+        "search",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:ai-planning",
+      "name": "AI planning",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Project health briefs, capacity insights, scenario planning, goal alignment, dashboard building and retrospectives.",
+      "icon": "fa-solid fa-diagram-project",
+      "accent": "assistant",
+      "category": "AI",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "ai",
+        "planning",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:ai-writing",
+      "name": "AI writing",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Brief-to-assets, audience-aware rewrites, template generation, document Q&A, multilingual summaries and visual outlines.",
+      "icon": "fa-solid fa-pen-nib",
+      "accent": "assistant",
+      "category": "AI",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "ai",
+        "writing",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:ai-reliability",
+      "name": "AI reliability",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Duplicate and inconsistency checks, missing-information prompts, cleanup suggestions, permission-aware answers, citations and admin controls.",
+      "icon": "fa-solid fa-shield-halved",
+      "accent": "assistant",
+      "category": "AI",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "ai",
+        "reliability",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "cc:ai-assistants",
+      "name": "AI assistants",
+      "developer": "cc",
+      "version": "0.1.0",
+      "description": "Workspace, meeting, task, search, workflow, writing and project-risk assistants that propose actions for review.",
+      "icon": "fa-solid fa-wand-magic-sparkles",
+      "accent": "assistant",
+      "category": "AI",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "ai",
+        "assistant",
+        "roadmap"
+      ]
+    },
+    {
+      "id": "selfhost:roundcube",
+      "name": "Roundcube webmail",
+      "developer": "selfhost",
+      "version": "1.6.0",
+      "description": "Host Roundcube beside CoolCloud, connect it to IMAP and SMTP, then add it as a CoolCloud app so it opens inside the sidebar.",
+      "icon": "fa-regular fa-envelope-open",
+      "accent": "mail",
+      "category": "Self-hosting",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "roundcube/roundcubemail:latest",
+        "port": 8081,
+        "domainRequired": false,
+        "mount": "classic-webmail"
+      },
+      "tags": [
+        "self-host",
+        "mail",
+        "webmail"
+      ]
+    },
+    {
+      "id": "selfhost:inboxeas",
+      "name": "Inboxeas mail server",
+      "developer": "selfhost",
+      "version": "0.1.0",
+      "description": "Self-host Inboxeas with your own domain, then point CoolCloud Mail at the IMAP and SMTP endpoints it exposes.",
+      "icon": "fa-solid fa-server",
+      "accent": "mail",
+      "category": "Self-hosting",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "inboxeas/inboxeas:latest",
+        "port": 8082,
+        "domainRequired": true,
+        "mount": "mail-server"
+      },
+      "tags": [
+        "self-host",
+        "mail",
+        "domain"
+      ]
+    },
+    {
+      "id": "selfhost:wordpress",
+      "name": "WordPress site",
+      "developer": "selfhost",
+      "version": "6.7.0",
+      "description": "Run WordPress with its own database, then register the site as a CoolCloud app: it opens in the content area and the CoolCloud sidebar stays visible.",
+      "icon": "fa-brands fa-wordpress",
+      "accent": "studio",
+      "category": "Self-hosting",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "wordpress:latest",
+        "port": 8083,
+        "domainRequired": false,
+        "mount": "website"
+      },
+      "tags": [
+        "self-host",
+        "website",
+        "cms"
       ]
     }
   ]
