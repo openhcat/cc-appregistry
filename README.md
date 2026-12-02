@@ -48,7 +48,7 @@ The registry CoolCloud installs its apps from. One JSON file lists every app; ea
 
 ### Core apps
 
-The nine core apps (`cc:files`, `cc:calendar`, `cc:mail`, `cc:contacts`, `cc:editor`, `cc:tasks`, `cc:connect`, `cc:media`, `cc:assistant`) ship as `runtime: "core"`. The platform provides their UI and HTTP routes; the registry owns their manifests, versions, categories and the list the installer pulls at setup. Every entry still names a folder here so the catalogue is complete and auditable.
+Core apps such as `cc:files`, `cc:calendar`, `cc:mail`, `cc:contacts`, `cc:editor`, `cc:tasks`, `cc:connect`, `cc:media` and `cc:assistant`, plus the built-in project, goals, sprints, whiteboards and developer apps, ship as `runtime: "core"`. The platform provides their UI and HTTP routes; the registry owns their versions, categories and the list the installer pulls at setup. Built and self-host entries name their installer folder; planned catalogue entries intentionally have no files yet.
 
 ### Essentials Pack apps
 
