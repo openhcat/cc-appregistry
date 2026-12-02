@@ -22,7 +22,10 @@
     "Customers",
     "Content",
     "Operations",
-    "Self-hosting"
+    "Self-hosting",
+    "Personal & home",
+    "Community & groups",
+    "Business operations"
   ],
   "apps": [
     {
@@ -554,19 +557,22 @@
     },
     {
       "id": "cc:issues",
-      "name": "Issue tracker",
+      "name": "Bug & incident tracker",
       "developer": "cc",
-      "version": "0.1.0",
-      "description": "Bug reports with severity, reproduction notes and links to tasks and releases.",
+      "version": "1.0.0",
+      "description": "Reports, severity, affected service, owner, status and follow-up tasks.",
       "icon": "fa-solid fa-bug",
       "accent": "projects",
-      "category": "Work management",
-      "status": "planned",
-      "available": false,
+      "category": "Developer",
+      "tier": "community",
       "tags": [
-        "engineering",
-        "roadmap"
-      ]
+        "bugs",
+        "incidents",
+        "severity"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
     },
     {
       "id": "cc:approvals",
@@ -1150,7 +1156,7 @@
       "name": "AI actions",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Task capture from chat, follow-up tracking, workflow recommendations, smart routing, natural-language commands, project setup, auto-tagging, deadline and dependency suggestions and workflow explanations. Runs through your Assistant provider key.",
+      "description": "Task capture from chat, follow-up tracking, workflow recommendations, smart routing, natural-language commands, project setup,…",
       "icon": "fa-solid fa-bolt",
       "accent": "assistant",
       "category": "AI",
@@ -1167,7 +1173,7 @@
       "name": "AI understanding",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Ask this workspace, thread catch-up, change summaries, document comparison, cross-project search, freshness checks and terminology help, with citations.",
+      "description": "Ask this workspace, thread catch-up, change summaries, document comparison, cross-project search, freshness checks and terminology help,…",
       "icon": "fa-solid fa-magnifying-glass-chart",
       "accent": "assistant",
       "category": "AI",
@@ -1201,7 +1207,7 @@
       "name": "AI writing",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Brief-to-assets, audience-aware rewrites, template generation, document Q&A, multilingual summaries and visual outlines. Personalized onboarding guides are part of this bundle.",
+      "description": "Brief-to-assets, audience-aware rewrites, template generation, document Q&A, multilingual summaries and visual outlines. Personalized…",
       "icon": "fa-solid fa-pen-nib",
       "accent": "assistant",
       "category": "AI",
@@ -1218,7 +1224,7 @@
       "name": "AI reliability",
       "developer": "cc",
       "version": "0.1.0",
-      "description": "Duplicate and inconsistency checks, missing-information prompts, cleanup suggestions, permission-aware answers, citations and admin controls.",
+      "description": "Duplicate and inconsistency checks, missing-information prompts, cleanup suggestions, permission-aware answers, citations and admin…",
       "icon": "fa-solid fa-shield-halved",
       "accent": "assistant",
       "category": "AI",
@@ -1298,7 +1304,7 @@
       "name": "WordPress site",
       "developer": "selfhost",
       "version": "6.7.0",
-      "description": "Run WordPress with its own database, then register the site as a CoolCloud app: it opens in the content area and the CoolCloud sidebar stays visible.",
+      "description": "Run WordPress with its own database, then register the site as a CoolCloud app: it opens in the content area and the CoolCloud sidebar…",
       "icon": "fa-brands fa-wordpress",
       "accent": "studio",
       "category": "Self-hosting",
@@ -1433,6 +1439,1663 @@
       "runtime": "core",
       "builtin": true,
       "available": true
+    },
+    {
+      "id": "cc:eng-tracker",
+      "name": "Engineering projects",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Connect epics, issues, releases and milestones to tasks and dashboards.",
+      "icon": "fa-solid fa-diagram-project",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "engineering",
+        "epics",
+        "milestones"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:backlog",
+      "name": "Backlog & sprint planning",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Story points, sprint goals, capacity and carryover.",
+      "icon": "fa-solid fa-list-check",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "backlog",
+        "sprint",
+        "capacity"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:code-review",
+      "name": "Code review hub",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Review requests, approvals, outstanding comments and links to code changes.",
+      "icon": "fa-solid fa-code-pull-request",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "tags": [
+        "code review",
+        "pull request",
+        "approvals"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:release-manager",
+      "name": "Release manager",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Version plans, change summaries, testing, approvals and release notes.",
+      "icon": "fa-solid fa-rocket",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "tags": [
+        "release",
+        "approvals",
+        "notes"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:api-catalog",
+      "name": "API catalog",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Document services, endpoints, owners, versions and reference docs.",
+      "icon": "fa-solid fa-plug-circle-bolt",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "api",
+        "services",
+        "docs"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:adr",
+      "name": "Architecture decisions",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Technical decisions, alternatives considered and follow-up dates.",
+      "icon": "fa-solid fa-gavel",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "adr",
+        "architecture",
+        "decisions"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:dev-portal",
+      "name": "Developer portal",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Service ownership, setup guides, environments, deployment status and docs.",
+      "icon": "fa-solid fa-laptop-code",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "portal",
+        "ownership",
+        "environment"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:oncall",
+      "name": "On-call handoff",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Share incidents, risks and open follow-ups between shifts.",
+      "icon": "fa-solid fa-phone-volume",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "on-call",
+        "handoff",
+        "incidents"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:feature-flags",
+      "name": "Feature flags & rollouts",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Owners, rollout stages, approvals and cleanup reminders.",
+      "icon": "fa-solid fa-toggle-on",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "tags": [
+        "flags",
+        "rollout",
+        "approvals"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:tech-debt",
+      "name": "Technical debt register",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Debt, impact, affected systems and planned remediation.",
+      "icon": "fa-solid fa-screwdriver-wrench",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "community",
+      "tags": [
+        "debt",
+        "remediation",
+        "systems"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:eng-capacity",
+      "name": "Engineering capacity",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Planned work, support load, on-call commitments and project capacity.",
+      "icon": "fa-solid fa-gauge-high",
+      "accent": "projects",
+      "category": "Developer",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "tags": [
+        "capacity",
+        "planning",
+        "on-call"
+      ],
+      "runtime": "core",
+      "builtin": true,
+      "available": true
+    },
+    {
+      "id": "cc:file-hub",
+      "name": "Central file hub",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Browse Collabora, cloud drives and project spaces in one place.",
+      "icon": "fa-solid fa-folder-tree",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "files",
+        "hub"
+      ]
+    },
+    {
+      "id": "cc:file-requests",
+      "name": "File requests",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Secure upload links, client requests and a checklist of what is missing.",
+      "icon": "fa-solid fa-inbox",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "upload",
+        "request",
+        "client"
+      ]
+    },
+    {
+      "id": "cc:pdf-tools",
+      "name": "PDF tools",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Merge, split, reorder, rotate, compress and comment on PDFs.",
+      "icon": "fa-regular fa-file-pdf",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "pdf",
+        "merge",
+        "compress"
+      ]
+    },
+    {
+      "id": "cc:document-approval",
+      "name": "Document approval",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Route files for review, collect feedback and track approval history.",
+      "icon": "fa-regular fa-circle-check",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "approval",
+        "review",
+        "files"
+      ]
+    },
+    {
+      "id": "cc:esign",
+      "name": "E-signature workflows",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Send agreements for signature and track completion and renewal dates.",
+      "icon": "fa-regular fa-file-signature",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "signature",
+        "contracts",
+        "renewal"
+      ]
+    },
+    {
+      "id": "cc:version-compare",
+      "name": "Version comparison",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Compare document versions with a clear change summary.",
+      "icon": "fa-solid fa-code-compare",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "versions",
+        "compare",
+        "changes"
+      ]
+    },
+    {
+      "id": "cc:media-library",
+      "name": "Media library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Images, video, brand assets and design files with tags and previews.",
+      "icon": "fa-regular fa-images",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "media",
+        "assets",
+        "previews"
+      ]
+    },
+    {
+      "id": "cc:digital-asset-manager",
+      "name": "Digital asset manager",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Approved logos, templates, product images and usage notes.",
+      "icon": "fa-solid fa-shapes",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "dam",
+        "brand",
+        "assets"
+      ]
+    },
+    {
+      "id": "cc:secure-sharing",
+      "name": "Secure sharing",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Share links with access controls, expiration and download settings.",
+      "icon": "fa-solid fa-link",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "sharing",
+        "links",
+        "access"
+      ]
+    },
+    {
+      "id": "cc:file-intake",
+      "name": "File intake and scanning",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Upload forms, receipts and paperwork, then extract fields into a reviewable record.",
+      "icon": "fa-solid fa-scanner",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "scan",
+        "intake",
+        "ocr"
+      ]
+    },
+    {
+      "id": "cc:retention",
+      "name": "Archive and retention",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Assign retention rules and flag records due for review.",
+      "icon": "fa-solid fa-box-archive",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "archive",
+        "retention",
+        "records"
+      ]
+    },
+    {
+      "id": "cc:templates-library",
+      "name": "Templates library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Approved proposals, briefs, spreadsheets, presentations and project documents.",
+      "icon": "fa-regular fa-copy",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "templates",
+        "documents"
+      ]
+    },
+    {
+      "id": "cc:project-file-room",
+      "name": "Project file room",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Collect a project’s files, decisions, approvals and deliverables in one view.",
+      "icon": "fa-solid fa-folder-open",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "project",
+        "files",
+        "deliverables"
+      ]
+    },
+    {
+      "id": "cc:backup-restore",
+      "name": "Backup and restore",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Recover earlier versions or restore accidentally removed files.",
+      "icon": "fa-solid fa-clock-rotate-left",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "backup",
+        "restore",
+        "versions"
+      ]
+    },
+    {
+      "id": "cc:file-activity",
+      "name": "File activity feed",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "See who uploaded, edited, shared or approved a file.",
+      "icon": "fa-solid fa-wave-square",
+      "accent": "projects",
+      "category": "Files",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "activity",
+        "audit",
+        "files"
+      ]
+    },
+    {
+      "id": "cc:help-center",
+      "name": "Customer help center",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Searchable guides, FAQs, release notes and tutorials.",
+      "icon": "fa-regular fa-circle-question",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "help center",
+        "guides",
+        "faq"
+      ]
+    },
+    {
+      "id": "cc:support-portal",
+      "name": "Support portal",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Customers submit requests, attach files, track status and see replies.",
+      "icon": "fa-solid fa-headset",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "support",
+        "portal",
+        "requests"
+      ]
+    },
+    {
+      "id": "cc:customer-space",
+      "name": "Shared project space",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "A controlled customer view of milestones, deliverables, decisions and meetings.",
+      "icon": "fa-solid fa-handshake",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "customer",
+        "project",
+        "shared"
+      ]
+    },
+    {
+      "id": "cc:customer-onboarding",
+      "name": "Customer onboarding hub",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Requirements, contacts, files, approvals and setup tasks in a guided checklist.",
+      "icon": "fa-solid fa-person-walking-arrow-right",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "onboarding",
+        "checklist",
+        "customer"
+      ]
+    },
+    {
+      "id": "cc:feedback-board",
+      "name": "Feedback board",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Feature requests, votes and comments connected to internal plans.",
+      "icon": "fa-regular fa-thumbs-up",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "feedback",
+        "votes",
+        "requests"
+      ]
+    },
+    {
+      "id": "cc:success-plans",
+      "name": "Customer success plans",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Goals, milestones, risks, owners and review dates for each account.",
+      "icon": "fa-solid fa-chart-line",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "success",
+        "goals",
+        "accounts"
+      ]
+    },
+    {
+      "id": "cc:renewals",
+      "name": "Renewal and contract tracker",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Key dates, stakeholders, obligations and renewal follow-ups.",
+      "icon": "fa-regular fa-calendar-check",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "renewal",
+        "contracts",
+        "dates"
+      ]
+    },
+    {
+      "id": "cc:customer-docs",
+      "name": "Customer document center",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Proposals, reports, contracts, invoices and deliverables in one space.",
+      "icon": "fa-regular fa-folder-open",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "documents",
+        "customer",
+        "deliverables"
+      ]
+    },
+    {
+      "id": "cc:customer-training",
+      "name": "Training and certification hub",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Courses, walkthroughs, quizzes and completion tracking for customers.",
+      "icon": "fa-solid fa-graduation-cap",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "training",
+        "certification",
+        "courses"
+      ]
+    },
+    {
+      "id": "cc:customer-community",
+      "name": "Customer community",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Discussions, peer groups, events and product announcements.",
+      "icon": "fa-solid fa-users",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "community",
+        "discussions",
+        "events"
+      ]
+    },
+    {
+      "id": "cc:usage-dashboard",
+      "name": "Usage and adoption dashboard",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Relevant activity and progress with clear definitions for each metric.",
+      "icon": "fa-solid fa-chart-simple",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "usage",
+        "adoption",
+        "metrics"
+      ]
+    },
+    {
+      "id": "cc:status-page",
+      "name": "Service status page",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Publish availability, planned maintenance and incident updates.",
+      "icon": "fa-solid fa-signal",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "status",
+        "uptime",
+        "incidents"
+      ]
+    },
+    {
+      "id": "cc:customer-meetings",
+      "name": "Customer meeting workspace",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Agendas, notes, decisions and follow-up actions in a shared place.",
+      "icon": "fa-regular fa-calendar-days",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "meetings",
+        "agenda",
+        "follow-up"
+      ]
+    },
+    {
+      "id": "cc:surveys",
+      "name": "Customer surveys",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Onboarding, satisfaction and post-support surveys connected to accounts.",
+      "icon": "fa-regular fa-rectangle-list",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "survey",
+        "nps",
+        "feedback"
+      ]
+    },
+    {
+      "id": "cc:billing-overview",
+      "name": "Billing and service overview",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Plans, invoices, service details and contacts where integrations allow.",
+      "icon": "fa-regular fa-credit-card",
+      "accent": "projects",
+      "category": "Customers",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "billing",
+        "invoices",
+        "plans"
+      ]
+    },
+    {
+      "id": "cc:personal-media",
+      "name": "Personal media library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Movies, shows, music, games and books you own, want or finished.",
+      "icon": "fa-solid fa-clapperboard",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "media",
+        "library",
+        "personal"
+      ]
+    },
+    {
+      "id": "cc:watchlist",
+      "name": "Watchlist picker",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Combine watchlists, mood, runtime and who is watching.",
+      "icon": "fa-solid fa-masks-theater",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "watchlist",
+        "movies",
+        "picker"
+      ]
+    },
+    {
+      "id": "cc:photos-memories",
+      "name": "Photos & memories",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Albums, event timelines, favorites and shared collections.",
+      "icon": "fa-regular fa-images",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "photos",
+        "albums",
+        "memories"
+      ]
+    },
+    {
+      "id": "cc:music-library",
+      "name": "Music library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Playlists, listening history, ratings and rediscovery.",
+      "icon": "fa-solid fa-music",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "music",
+        "playlists",
+        "listening"
+      ]
+    },
+    {
+      "id": "cc:podcast-shelf",
+      "name": "Podcast & audiobook shelf",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Subscriptions, queues, bookmarks, notes and progress.",
+      "icon": "fa-solid fa-headphones",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "podcasts",
+        "audiobooks",
+        "queue"
+      ]
+    },
+    {
+      "id": "cc:reading-library",
+      "name": "Reading library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Ebooks, articles, comics, lists, highlights and progress.",
+      "icon": "fa-solid fa-book-open",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "reading",
+        "books",
+        "highlights"
+      ]
+    },
+    {
+      "id": "cc:game-library",
+      "name": "Game library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Games across platforms, backlogs, playtime, achievements and ownership.",
+      "icon": "fa-solid fa-gamepad",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "games",
+        "backlog",
+        "achievements"
+      ]
+    },
+    {
+      "id": "cc:media-diary",
+      "name": "Media diary",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "A personal journal of what you watched, read, played or listened to.",
+      "icon": "fa-regular fa-pen-to-square",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "diary",
+        "journal",
+        "media"
+      ]
+    },
+    {
+      "id": "cc:family-media",
+      "name": "Family media space",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Profiles, shared lists, parental controls and household recommendations.",
+      "icon": "fa-solid fa-people-roof",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "family",
+        "profiles",
+        "parental"
+      ]
+    },
+    {
+      "id": "cc:media-inbox",
+      "name": "Media inbox",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Save links, trailers, songs, books and videos to sort later.",
+      "icon": "fa-solid fa-inbox",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "inbox",
+        "save",
+        "links"
+      ]
+    },
+    {
+      "id": "cc:service-directory",
+      "name": "Service directory",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Browse self-hosted integrations by media, photos, reading, home or files.",
+      "icon": "fa-solid fa-server",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "integrations",
+        "directory",
+        "self-host"
+      ]
+    },
+    {
+      "id": "cc:media-connectors",
+      "name": "Self-hosted media connectors",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Connect Jellyfin, Immich, Navidrome, Audiobookshelf and similar services.",
+      "icon": "fa-solid fa-plug",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "jellyfin",
+        "immich",
+        "navidrome",
+        "integrations"
+      ]
+    },
+    {
+      "id": "cc:media-automations",
+      "name": "Personal media automations",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Save-to-queue and new-album notifications across connected services.",
+      "icon": "fa-solid fa-wand-magic-sparkles",
+      "accent": "projects",
+      "category": "Media",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "automation",
+        "media",
+        "notifications"
+      ]
+    },
+    {
+      "id": "cc:home-inventory",
+      "name": "Home inventory",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Appliances, warranties, manuals, receipts and maintenance history.",
+      "icon": "fa-solid fa-couch",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "home",
+        "inventory",
+        "warranty"
+      ]
+    },
+    {
+      "id": "cc:home-maintenance",
+      "name": "Home maintenance planner",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Recurring reminders for filters, inspections and seasonal chores.",
+      "icon": "fa-solid fa-house-chimney-crack",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "home",
+        "maintenance",
+        "reminders"
+      ]
+    },
+    {
+      "id": "cc:household-chores",
+      "name": "Household chores",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Assign routines, rotate responsibilities and keep a shared checklist.",
+      "icon": "fa-solid fa-broom",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "chores",
+        "household",
+        "routines"
+      ]
+    },
+    {
+      "id": "cc:meal-planner",
+      "name": "Meal planner & pantry",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Plan meals, track what is on hand and build a shopping list.",
+      "icon": "fa-solid fa-utensils",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "meals",
+        "pantry",
+        "shopping"
+      ]
+    },
+    {
+      "id": "cc:personal-admin",
+      "name": "Personal admin tracker",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Renewal dates, appointments and important paperwork in one place.",
+      "icon": "fa-regular fa-id-card",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "personal",
+        "renewals",
+        "paperwork"
+      ]
+    },
+    {
+      "id": "cc:trip-organizer",
+      "name": "Trip organizer",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Itineraries, reservations, packing lists and shared expenses.",
+      "icon": "fa-solid fa-plane",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "travel",
+        "itinerary",
+        "packing"
+      ]
+    },
+    {
+      "id": "cc:pet-care",
+      "name": "Pet care planner",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Feeding routines, supplies, appointments and care notes.",
+      "icon": "fa-solid fa-paw",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "pets",
+        "care",
+        "appointments"
+      ]
+    },
+    {
+      "id": "cc:vehicle-manager",
+      "name": "Vehicle manager",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Maintenance, documents, reminders and service records.",
+      "icon": "fa-solid fa-car",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "vehicle",
+        "maintenance",
+        "documents"
+      ]
+    },
+    {
+      "id": "cc:family-calendar",
+      "name": "Family calendar",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Coordinate events, school dates, appointments and shared tasks.",
+      "icon": "fa-regular fa-calendar",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "family",
+        "calendar",
+        "tasks"
+      ]
+    },
+    {
+      "id": "cc:emergency-info",
+      "name": "Emergency information",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Household contacts, instructions and essential records, kept secure.",
+      "icon": "fa-solid fa-kit-medical",
+      "accent": "projects",
+      "category": "Personal & home",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "emergency",
+        "contacts",
+        "records"
+      ]
+    },
+    {
+      "id": "cc:volunteer-coordinator",
+      "name": "Volunteer coordinator",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Shifts, availability, roles and event checklists.",
+      "icon": "fa-solid fa-people-carry-box",
+      "accent": "projects",
+      "category": "Community & groups",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "volunteers",
+        "shifts",
+        "events"
+      ]
+    },
+    {
+      "id": "cc:club-hub",
+      "name": "Club or association hub",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Membership, events, announcements, dues and shared resources.",
+      "icon": "fa-solid fa-people-group",
+      "accent": "projects",
+      "category": "Community & groups",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "club",
+        "membership",
+        "events"
+      ]
+    },
+    {
+      "id": "cc:event-operations",
+      "name": "Event operations",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Schedules, equipment, vendors, volunteers and day-of tasks.",
+      "icon": "fa-regular fa-calendar-check",
+      "accent": "projects",
+      "category": "Community & groups",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "events",
+        "operations",
+        "vendors"
+      ]
+    },
+    {
+      "id": "cc:resource-booking",
+      "name": "Shared resource booking",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Reserve rooms, tools, equipment, vehicles or community spaces.",
+      "icon": "fa-regular fa-clock",
+      "accent": "projects",
+      "category": "Community & groups",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "booking",
+        "resources",
+        "spaces"
+      ]
+    },
+    {
+      "id": "cc:neighborhood-requests",
+      "name": "Neighborhood requests",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Maintenance reports, local ideas and follow-up status.",
+      "icon": "fa-solid fa-house-flag",
+      "accent": "projects",
+      "category": "Community & groups",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "neighborhood",
+        "requests",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "cc:nonprofit-ops",
+      "name": "Nonprofit operations",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Donors, grants, programs, volunteers and reporting deadlines.",
+      "icon": "fa-solid fa-hand-holding-heart",
+      "accent": "projects",
+      "category": "Community & groups",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "nonprofit",
+        "donors",
+        "grants"
+      ]
+    },
+    {
+      "id": "cc:procurement",
+      "name": "Procurement requests",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Submit purchases, compare options, route approvals and track delivery.",
+      "icon": "fa-solid fa-cart-shopping",
+      "accent": "projects",
+      "category": "Business operations",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "procurement",
+        "purchases",
+        "approvals"
+      ]
+    },
+    {
+      "id": "cc:asset-tracking",
+      "name": "Equipment and asset tracking",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Assign devices, record condition and manage returns.",
+      "icon": "fa-solid fa-laptop-file",
+      "accent": "projects",
+      "category": "Business operations",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "assets",
+        "equipment",
+        "returns"
+      ]
+    },
+    {
+      "id": "cc:incident-problem",
+      "name": "Incident and problem tracking",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Service disruptions, decisions, owners and follow-up actions.",
+      "icon": "fa-solid fa-triangle-exclamation",
+      "accent": "projects",
+      "category": "Business operations",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "incident",
+        "problem",
+        "service"
+      ]
+    },
+    {
+      "id": "cc:capacity-scheduling",
+      "name": "Capacity and scheduling",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Shifts, availability, workload and coverage.",
+      "icon": "fa-solid fa-calendar-week",
+      "accent": "projects",
+      "category": "Business operations",
+      "tier": "enterprise",
+      "enterprise": true,
+      "enterpriseOnly": true,
+      "contact": "mailto:coolcloud.getenterprise@hatcat.me",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "capacity",
+        "scheduling",
+        "coverage"
+      ]
+    },
+    {
+      "id": "cc:quality-checks",
+      "name": "Quality checks",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Inspection lists, results and corrective actions.",
+      "icon": "fa-solid fa-clipboard-check",
+      "accent": "projects",
+      "category": "Business operations",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "quality",
+        "inspection",
+        "checks"
+      ]
+    },
+    {
+      "id": "cc:service-dashboard",
+      "name": "Service dashboard",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Connected services, reachability and links to their interfaces.",
+      "icon": "fa-solid fa-server",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "self-host",
+        "services",
+        "status"
+      ]
+    },
+    {
+      "id": "cc:maintenance-calendar",
+      "name": "Maintenance calendar",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Updates, backups, certificate renewals and routine checks.",
+      "icon": "fa-regular fa-calendar-days",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "maintenance",
+        "backups",
+        "certificates"
+      ]
+    },
+    {
+      "id": "cc:backup-checklist",
+      "name": "Backup checklist",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Which services have backups and when recovery was last tested.",
+      "icon": "fa-solid fa-database",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "backup",
+        "recovery",
+        "checklist"
+      ]
+    },
+    {
+      "id": "cc:home-lab-changelog",
+      "name": "Change log",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Configuration changes, dates and rollback notes.",
+      "icon": "fa-solid fa-list",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "changelog",
+        "changes",
+        "rollback"
+      ]
+    },
+    {
+      "id": "cc:home-lab-inventory",
+      "name": "Home-lab inventory",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Servers, drives, network gear, software and warranties.",
+      "icon": "fa-solid fa-network-wired",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "homelab",
+        "inventory",
+        "network"
+      ]
+    },
+    {
+      "id": "cc:service-request",
+      "name": "Service request board",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Broken connections, devices or shared services reported by household members.",
+      "icon": "fa-solid fa-ticket",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "requests",
+        "service",
+        "household"
+      ]
+    },
+    {
+      "id": "cc:automation-library",
+      "name": "Automation library",
+      "developer": "cc",
+      "version": "1.0.0",
+      "description": "Personal automations with descriptions, owners and enable/disable controls.",
+      "icon": "fa-solid fa-robot",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "planned",
+      "available": false,
+      "tags": [
+        "automation",
+        "library",
+        "controls"
+      ]
+    },
+    {
+      "id": "selfhost:jellyfin",
+      "name": "Jellyfin",
+      "developer": "selfhost",
+      "version": "1.0.0",
+      "description": "Movies and shows from a self-hosted Jellyfin library.",
+      "icon": "fa-solid fa-film",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "jellyfin/jellyfin:latest",
+        "port": 8096,
+        "containerPort": 8096,
+        "domainRequired": false
+      },
+      "tags": [
+        "media",
+        "movies",
+        "self-host"
+      ]
+    },
+    {
+      "id": "selfhost:immich",
+      "name": "Immich",
+      "developer": "selfhost",
+      "version": "1.0.0",
+      "description": "Self-hosted photo and video library.",
+      "icon": "fa-regular fa-images",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "ghcr.io/imagegenius/immich:latest",
+        "port": 2283,
+        "containerPort": 8080,
+        "domainRequired": false
+      },
+      "tags": [
+        "photos",
+        "media",
+        "self-host"
+      ]
+    },
+    {
+      "id": "selfhost:navidrome",
+      "name": "Navidrome",
+      "developer": "selfhost",
+      "version": "1.0.0",
+      "description": "Self-hosted music collection and streaming.",
+      "icon": "fa-solid fa-music",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "deluan/navidrome:latest",
+        "port": 4533,
+        "containerPort": 4533,
+        "domainRequired": false
+      },
+      "tags": [
+        "music",
+        "streaming",
+        "self-host"
+      ]
+    },
+    {
+      "id": "selfhost:audiobookshelf",
+      "name": "Audiobookshelf",
+      "developer": "selfhost",
+      "version": "1.0.0",
+      "description": "Audiobooks and podcasts from your own library.",
+      "icon": "fa-solid fa-headphones",
+      "accent": "projects",
+      "category": "Self-hosting",
+      "tier": "community",
+      "status": "selfhost",
+      "available": false,
+      "selfHost": {
+        "image": "ghcr.io/advplyr/audiobookshelf:latest",
+        "port": 13378,
+        "containerPort": 80,
+        "domainRequired": false
+      },
+      "tags": [
+        "audiobooks",
+        "podcasts",
+        "self-host"
+      ]
     }
   ]
 }

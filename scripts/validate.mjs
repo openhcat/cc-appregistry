@@ -70,7 +70,8 @@ for (const entry of registry.apps || []) {
   for (const field of ['name', 'developer', 'version', 'description', 'icon']) {
     if (!entry[field]) fail(`${label}: ${field} is required`);
   }
-  if (!entry.enterprise && !entry.path) fail(`${label}: path is required`);
+  const catalogue = entry.status === 'planned' || entry.status === 'selfhost' || entry.runtime === 'core' || entry.builtin;
+  if (!entry.enterprise && !catalogue && !entry.path) fail(`${label}: path is required`);
   if (entry.enterprise && !entry.contact) fail(`${label}: enterprise entries need a contact URL`);
   if (entry.developer && entry.id && entry.id.split(':')[0] !== entry.developer) {
     fail(`${label}: developer must match the id prefix`);
@@ -84,6 +85,10 @@ for (const entry of registry.apps || []) {
   /* Enterprise-only apps are catalogue entries: the code ships with the
      commercial edition and is not downloadable from this public registry. */
   if (entry.enterprise) continue;
+
+  /* Planned apps, self-host definitions and built-in apps are catalogue
+     entries too: they have no downloadable package in this repository. */
+  if (catalogue) continue;
 
   const files = Array.isArray(entry.files) ? entry.files : [];
   if (!files.includes('manifest.json')) fail(`${label}: files must include manifest.json`);

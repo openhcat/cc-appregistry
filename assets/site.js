@@ -81,7 +81,7 @@ function render() {
   grid.innerHTML = list.length
     ? list
         .map(
-          (app) => `<article class="card">
+          (app) => `<article class="card ${app.category === 'AI' ? 'ai' : ''}">
             <div class="top">
               <span class="icon">${icon(app.icon)}</span>
               <div style="min-width:0">
@@ -99,6 +99,8 @@ function render() {
                   ? '<span class="badge core">core</span>'
                   : '<span class="badge">app</span>'
               }
+              ${app.status === 'planned' ? '<span class="badge">planned</span>' : ''}
+              ${app.status === 'selfhost' ? '<span class="badge">self-host</span>' : ''}
               ${app.essentials ? '<span class="badge essential">essentials</span>' : ''}
               ${app.beta ? '<span class="badge">beta</span>' : ''}
             </div>
@@ -109,7 +111,13 @@ function render() {
               <a class="copy" style="text-decoration:none" href="${escapeHtml(app.contact || ENTERPRISE_CONTACT)}">Contact us</a>
               <a class="copy" style="text-decoration:none" href="${ENTERPRISE_CONTACT}">Get Enterprise</a>
             </div>`
-                : `<div class="code">coolcloud --install ${escapeHtml(app.id)}</div>
+                : app.status === 'planned'
+                  ? `<div class="code">Planned — listed for the roadmap</div>
+            <div class="foot"><span class="badge">No files yet</span></div>`
+                  : app.status === 'selfhost'
+                    ? `<div class="code">Self-host with Docker</div>
+            <div class="foot"><span class="badge">Install from the App Store</span></div>`
+                    : `<div class="code">coolcloud --install ${escapeHtml(app.id)}</div>
             <div class="foot">
               <button class="copy" data-copy="coolcloud --install ${escapeHtml(app.id)}">Copy install</button>
               <a class="copy" style="text-decoration:none" href="https://github.com/openhcat/cc-appregistry/tree/main/${escapeHtml(

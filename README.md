@@ -2,7 +2,9 @@
 
 The registry CoolCloud installs its apps from. One JSON file lists every app; each entry names the folder that holds `manifest.json`, the files an installer downloads, and optionally its own git repository.
 
-> **Get Enterprise for more apps.** Entries marked **ENTERPRISE ONLY** are catalogue listings: their code ships with [CoolCloud Enterprise](mailto:coolcloud.getenterprise@hatcat.me), not with this public registry.
+> **CoolCloud AI is included.** The Assistant uses your own provider key, cites workspace sources and asks before changing a ticket, posting a comment or triggering a release. Developer apps cover delivery, quality, releases and service ownership from day one.
+>
+> **CoolCloud Enterprise** adds code review and release control, feature flags, engineering capacity, approvals, retention, customer operations and more. Enterprise apps stay visible here with an **ENTERPRISE ONLY** badge and no downloadable files.
 
 - **Product homepage:** https://coolcloud.odoo.com/
 - **Browse:** https://openhcat.github.io/cc-appregistry/
