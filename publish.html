@@ -22,6 +22,7 @@
         <nav aria-label="Registry">
           <a href="./">Explore</a>
           <a class="active" href="publish.html">Publish an app</a>
+          <a href="terms.html">Developer terms</a>
           <a href="https://github.com/openhcat/cc-appregistry" target="_blank" rel="noopener noreferrer">GitHub</a>
         </nav>
       </div>
@@ -41,6 +42,14 @@
           <b>Before you start.</b> Apps are code that people install on their own servers. Publish something you would
           run yourself, keep it small, and state which API endpoints it uses. The registry is a catalogue, not a security
           review.
+        </div>
+
+        <div class="callout">
+          <b>Required: App Developer Terms.</b> Read the
+          <a href="terms.html">developer terms</a> before you build or submit an app. An app must not unlock, recreate,
+          proxy or automate around CoolCloud Enterprise apps, features, licence checks, seat limits, approvals, audit
+          controls, SSO, encryption or retention rules. Submitting a manifest or pull request means you accept those
+          terms for the app and every version you publish.
         </div>
 
         <h2>1. Create the app folder</h2>
@@ -200,6 +209,8 @@ await fetch('/api/apps/acme:notes/storage', {
         <span>Official CoolCloud App Registry</span>
         <span>·</span>
         <a href="./">Explore</a>
+        <span>·</span>
+        <a href="terms.html">Developer terms</a>
         <span>·</span>
         <a href="https://github.com/openhcat/cc-appregistry" target="_blank" rel="noopener noreferrer">Source</a>
       </div>

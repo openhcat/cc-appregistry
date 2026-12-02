@@ -1,5 +1,11 @@
 # Publishing an app
 
+## Accept the developer terms first
+
+Read the [App Developer Terms](TERMS.md) before you start. By submitting a manifest, opening a registry pull request or distributing an app through CoolCloud, you accept those terms for the app and every version you publish.
+
+In particular, an app must not unlock, recreate, proxy or automate around CoolCloud Enterprise apps, features, licence checks, seat limits, approvals, audit controls, SSO, encryption or retention rules. It must not bypass authentication, permissions, consent, ACLs or rate limits, hide where data goes, or mislabel an Enterprise entry as Community.
+
 An app is a folder with a `manifest.json` and a web entry point. No build step, no bundler, no SDK: it runs same-origin in a sandboxed frame and talks to the normal HTTP API with the signed-in session cookie.
 
 ## 1. The folder

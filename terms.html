@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>App Developer Terms · CoolCloud App Registry</title>
+    <meta name="description" content="Terms for publishing CoolCloud apps, including the prohibition on bypassing Enterprise apps, licensing and access controls." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <span class="mark">CC</span>
+        <div class="brandline">
+          <b>CoolCloud App Registry</b>
+          <span>Official registry · opencloud umbrella</span>
+        </div>
+        <nav aria-label="Registry">
+          <a href="./">Explore</a>
+          <a href="publish.html">Publish an app</a>
+          <a class="active" href="terms.html">Developer terms</a>
+          <a href="https://github.com/openhcat/cc-appregistry" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="doc">
+        <span class="eyebrow"><i class="fa-solid fa-file-contract"></i> App developer terms</span>
+        <h1>Build useful apps. Never bypass Enterprise.</h1>
+        <p class="lede">
+          These terms apply when you build, submit, publish, distribute or maintain an app for CoolCloud or the Official
+          CoolCloud App Registry. Submitting a manifest, opening a pull request, publishing a registry, or distributing an
+          app for installation through CoolCloud means you accept them.
+        </p>
+
+        <div class="callout">
+          <b>The rule that matters most.</b> An app must not unlock, recreate, proxy or automate around CoolCloud Enterprise
+          apps, features, licence checks, seat limits, approvals, audit controls, SSO, encryption or retention rules. An app
+          that exists mainly to avoid buying an Enterprise capability is not allowed.
+        </div>
+
+        <h2>1. Build honestly</h2>
+        <p>
+          Build something useful and describe it accurately. Do not impersonate CoolCloud, another developer or an app, and
+          do not use names, logos or branding in a way that suggests endorsement you do not have. Keep manifest versions,
+          permissions, screenshots, descriptions and changelogs accurate.
+        </p>
+
+        <h2>2. Enterprise and paid editions</h2>
+        <p>You must not use an app to:</p>
+        <ul>
+          <li>unlock, enable, imitate, proxy or provide access to an Enterprise-only app, feature or edition;</li>
+          <li>bypass licence enforcement, entitlement checks, seat limits, organisation limits, trial limits or paid-feature gates;</li>
+          <li>bypass Enterprise security or governance controls, including SSO, audit logs, approvals, retention, encryption, roles, device controls or data residency;</li>
+          <li>redistribute or expose Enterprise-only files, source, keys, APIs or private endpoints;</li>
+          <li>label an Enterprise-only entry as Community, free, included or generally available when it is not;</li>
+          <li>help a customer misrepresent their edition, seats, organisation or entitlement.</li>
+        </ul>
+        <p>
+          Integration with an Enterprise system is allowed only through an authorised, documented interface and only for the
+          customer's own licensed use. Integration is not permission to bypass the licensed feature.
+        </p>
+
+        <h2>3. Security and access controls</h2>
+        <p>
+          Never bypass authentication, authorisation, consent prompts, ACLs, audit logging, rate limits or sandbox
+          boundaries. Do not collect credentials, exfiltrate data to an undisclosed host, hide network requests, include
+          malware or retain data after access is revoked. Report CoolCloud vulnerabilities privately instead of exploiting
+          them.
+        </p>
+
+        <h2>4. Privacy and user data</h2>
+        <ul>
+          <li>Collect only what the app needs and say what it stores, which endpoints it calls and where data goes.</li>
+          <li>Respect consent and revocation; stop using data when permission is withdrawn.</li>
+          <li>Do not sell, rent or repurpose personal data without a lawful basis and clear disclosure.</li>
+          <li>Keep API keys, tokens, private URLs and secrets out of the app package.</li>
+          <li>Comply with applicable privacy, retention and data-protection law.</li>
+        </ul>
+
+        <h2>5. Ownership and licence</h2>
+        <p>
+          You retain ownership of your app. You grant CoolCloud a non-exclusive, worldwide, royalty-free licence to list,
+          cache, reproduce, display, distribute and update the app package and metadata for operating the App Store and
+          registry. You must have the rights needed to grant that licence and to distribute everything in the package.
+        </p>
+
+        <h2>6. Paid apps and third parties</h2>
+        <p>
+          Disclose app charges, renewals and which third party the customer is contracting with. CoolCloud is not your
+          merchant unless a separate written agreement says so. You are responsible for your app's terms, refunds, support,
+          availability and third-party platform compliance.
+        </p>
+
+        <h2>7. Updates, support and removal</h2>
+        <p>
+          Bump the version for every change, maintain the app while it is listed, and publish security fixes promptly. Do
+          not add permissions, data recipients or paid requirements in an update without clear notice. We may review,
+          reject, delist, suspend or remove an app at any time for a security, legal, Enterprise-bypass or access-control
+          concern. Removal is not a guarantee that user data has been deleted.
+        </p>
+
+        <h2>8. Review is not a guarantee</h2>
+        <p>
+          A listing is a catalogue decision, not a security audit, legal review, endorsement or warranty. You remain
+          responsible for your code, dependencies, data handling and support.
+        </p>
+
+        <h2>9. Liability and indemnity</h2>
+        <p>
+          To the extent permitted by law, CoolCloud and its operators are not liable for indirect, incidental, special,
+          consequential or punitive damages, or for lost profits, data, goodwill or opportunity arising from your app or
+          the registry. You agree to indemnify CoolCloud and its operators against claims and reasonable costs arising from
+          your app, your data handling, your breach of these terms or your infringement of another person's rights. Nothing
+          here limits liability that cannot lawfully be limited.
+        </p>
+
+        <h2>10. Changes and contact</h2>
+        <p>
+          We may update these terms as CoolCloud evolves. The current version is published with the registry, and material
+          changes are dated. Continuing to publish after a change means you accept the updated terms. Questions, app
+          reviews and security reports:
+          <a href="mailto:coolcloud.getenterprise@hatcat.me">coolcloud.getenterprise@hatcat.me</a>.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="publish.html"><i class="fa-solid fa-upload"></i> I accept — open the publishing guide</a>
+          <a class="btn" href="./">Browse the registry</a>
+        </div>
+        <p class="tiny dim">Last updated 2 December 2026. This page is the public developer terms for the Official CoolCloud App Registry.</p>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <span>Official CoolCloud App Registry</span>
+        <span>·</span>
+        <a href="./">Explore</a>
+        <span>·</span>
+        <a href="publish.html">Publish an app</a>
+        <span>·</span>
+        <a href="https://github.com/openhcat/cc-appregistry" target="_blank" rel="noopener noreferrer">Source</a>
+      </div>
+    </footer>
+  </body>
+</html>
